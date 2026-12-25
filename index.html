@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Drawingnotes</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="아이패드와 펜슬로 그리는 개인용 그림 앱">
+<meta name="theme-color" content="#1c1d21">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Drawingnotes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-theme="dark">
+<main id="gallery"></main>
+<div id="app" inert>
+  <div id="stage"><canvas id="gl"></canvas><canvas id="ov"></canvas><div id="loupe" aria-hidden="true"></div></div>
+  <nav id="top"></nav>
+  <nav id="rail"></nav>
+  <button id="zoom" title="화면에 맞추기">100%</button>
+  <aside id="pinned"></aside>
+  <div id="bottom"><div id="shapebar"></div><div id="dock"></div><div id="tline"></div></div>
+  <div id="meter"><span></span><b><i></i></b></div>
+  <div id="sizetip"><canvas></canvas><span></span></div>
+  <button id="unfull" aria-label="전체 화면 끝내기"></button>
+</div>
+<div id="toast" role="status"></div>
+<div id="busy" role="alert"><span></span></div>
+<div id="fatal" hidden><h2>열 수 없어요</h2><p>이 브라우저는 WebGL2를 지원하지 않아요. 최신 사파리나 크롬에서 열어 주세요.</p></div>
+<script src="js/util.js"></script><script src="js/gl.js"></script><script src="js/brushes.js"></script><script src="js/doc.js"></script><script src="js/stroke.js"></script><script src="js/tools.js"></script><script src="js/fx.js"></script><script src="js/extras.js"></script><script src="js/files.js"></script><script src="js/ui.js"></script><script src="js/app.js"></script>
+</body>
+</html>
